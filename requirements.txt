@@ -1,0 +1,14 @@
+# Install PyTorch first (GPU build for NVIDIA cards):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# CPU only / macOS:
+#   pip install torch torchvision
+numpy
+scipy
+scikit-learn
+pillow
+pillow-heif
+tqdm
+open_clip_torch
+onnxruntime-gpu; platform_system != "Darwin"
+onnxruntime; platform_system == "Darwin"
+insightface

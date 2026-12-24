@@ -1,0 +1,45 @@
+# ---- Personal data: never commit ----
+photos/*
+!photos/.gitkeep
+Sorted/
+Sorted*/
+videos/
+report.csv
+*.csv
+
+# Any image or video file, anywhere in the repo
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.heif
+*.gif
+*.raw
+*.dng
+*.cr2
+*.nef
+*.arw
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# ---- Environment, logs, caches ----
+venv/
+.venv/
+__pycache__/
+*.pyc
+install_log*.txt
+*.log
+check.txt
+.insightface/
+.cache/
+
+# ---- OS files ----
+Thumbs.db
+desktop.ini
+.DS_Store
